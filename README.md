@@ -2,6 +2,10 @@
 
 Turn a recipe video into a Finnish grocery checklist. Keep a local record of what you actually ordered, how often you made purchases for a recipe, and how prices changed by brand.
 
+## Install in Gemini
+
+Follow the [Gemini installation guide](Gemini/Install-a-Gemini-skill.md). Upload the [Gemini skill](Gemini/recipe-basket/SKILL.md) under **Customize → Skills**. Add the [fictional price index](Gemini/Recipe-Price-Index.md) separately as a notebook source to try the tests.
+
 ## Try it in a chat
 
 Copy [the portable prompt](portable-prompt.txt) into your assistant, then paste a YouTube link, Facebook Reel or ingredient list. For a first test, try this request.
