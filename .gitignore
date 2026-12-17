@@ -1,0 +1,14 @@
+# Only intended distribution files should ever be staged by default.
+*
+!/.gitignore
+!/README.md
+!/AGENTS.md
+!/CLAUDE.md
+!/portable-prompt.txt
+!/refresh.py
+!/test_refresh.py
+!/.agents/
+!/.agents/rules/
+!/.agents/rules/recipes.md
+!/recipe-basket/
+!/recipe-basket/SKILL.md
